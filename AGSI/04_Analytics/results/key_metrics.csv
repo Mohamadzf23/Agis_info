@@ -1,0 +1,14 @@
+﻿metric,value
+rows,21021.0
+top10_sku_share,0.7824433225472256
+top10_accounts,0.3405757397376284
+discount_100_share,0.42830408792458957
+ret_1149_1150_share,0.9342723004694836
+child_clients_remaining,6.0
+child_bills_remaining,12.0
+mochi_regular,282.0
+mochi_review,120.0
+missing_distribution,62.0
+batch_missing,21021.0
+bills_with_due,1.0
+representatives,11.0

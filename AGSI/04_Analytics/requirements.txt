@@ -1,0 +1,7 @@
+numpy==1.26.4
+pandas==2.2.2
+jdatetime==4.1.1
+openpyxl==3.1.5
+Jinja2==3.1.6
+ipykernel==6.30.0
+jupyterlab==4.2.7
